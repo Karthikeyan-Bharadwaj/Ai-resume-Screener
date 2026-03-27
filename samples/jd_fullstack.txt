@@ -1,0 +1,40 @@
+Job Title: Senior Full-Stack Developer
+
+Company: InnovateTech Solutions
+Location: Remote / Hybrid (Bangalore, India)
+Employment Type: Full-time
+
+ABOUT THE ROLE
+We are looking for a Senior Full-Stack Developer to join our engineering team. The ideal candidate will have strong experience in building modern web applications with React.js and Node.js, and will help us scale our platform to serve millions of users.
+
+RESPONSIBILITIES
+- Design and develop scalable web applications using React.js and Node.js
+- Build and maintain RESTful APIs and microservices architecture
+- Write clean, well-documented, and testable code
+- Collaborate with cross-functional teams including product, design, and QA
+- Participate in code reviews and mentor junior team members
+- Implement CI/CD pipelines and DevOps best practices
+- Optimize application performance and ensure high availability
+
+REQUIREMENTS
+- 5+ years of professional software development experience
+- Strong proficiency in JavaScript/TypeScript and React.js
+- Backend experience with Node.js, Express.js, or similar frameworks
+- Database experience with PostgreSQL or MongoDB
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Familiarity with Docker, Kubernetes, and container orchestration
+- Understanding of Agile methodologies and CI/CD practices
+- Strong problem-solving and communication skills
+
+NICE TO HAVE
+- Experience with Python (FastAPI or Django)
+- Knowledge of GraphQL and WebSocket protocols
+- Contributions to open-source projects
+- Experience with system design and architectural patterns
+
+BENEFITS
+- Competitive salary with equity options
+- Health insurance and wellness programs
+- Flexible working hours and remote-first culture
+- Annual learning budget of $2,000
+- 25 days paid time off

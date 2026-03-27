@@ -1,0 +1,31 @@
+Job Title: Machine Learning Engineer
+
+Company: AI Innovations Corp
+Location: New York, NY (Hybrid)
+Employment Type: Full-time
+
+ABOUT THE ROLE
+We're seeking a Machine Learning Engineer to build and deploy ML models at scale. You'll work on cutting-edge NLP and computer vision projects, collaborating with data scientists and software engineers.
+
+RESPONSIBILITIES
+- Design, build, and deploy machine learning models in production
+- Develop and maintain ML pipelines using MLflow and Kubeflow
+- Collaborate with data engineers to build scalable data infrastructure
+- Conduct experiments and A/B tests to evaluate model performance
+- Stay current with latest ML research and implement state-of-the-art techniques
+- Write production-quality code with comprehensive testing
+
+REQUIREMENTS
+- 3+ years of experience in machine learning or data science
+- Strong programming skills in Python
+- Deep experience with TensorFlow, PyTorch, or JAX
+- Proficiency in SQL and big data technologies (Spark, Hadoop)
+- Experience deploying ML models in production (Docker, Kubernetes)
+- Strong statistical and mathematical foundation
+- Excellent problem-solving and communication skills
+
+NICE TO HAVE
+- Experience with NLP or computer vision
+- Published ML research or conference papers
+- Familiarity with cloud ML platforms (AWS SageMaker, GCP Vertex AI)
+- Experience with real-time inference systems

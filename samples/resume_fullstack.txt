@@ -1,0 +1,31 @@
+John Smith
+Email: john.smith@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith
+
+SUMMARY
+Full-stack software developer with 5+ years of experience building scalable web applications. Proficient in React.js, Node.js, and Python. Passionate about writing clean, maintainable code and delivering high-quality products. Strong background in Agile development and CI/CD practices.
+
+SKILLS
+- Programming: JavaScript, TypeScript, Python, Java
+- Frontend: React.js, Next.js, HTML5, CSS3, TailwindCSS
+- Backend: Node.js, Express.js, FastAPI, Django
+- Databases: PostgreSQL, MongoDB, Redis
+- Cloud: AWS (EC2, S3, Lambda), Docker, Kubernetes
+- Tools: Git, GitHub Actions, Jenkins, JIRA
+
+EXPERIENCE
+Senior Software Engineer — TechCorp Solutions | Jan 2022 - Present
+- Led development of a customer-facing dashboard using React and TypeScript, serving 50,000+ users
+- Designed RESTful APIs with Node.js and Express, reducing API response times by 40%
+- Implemented CI/CD pipelines using GitHub Actions, cutting deployment time from 2 hours to 15 minutes
+- Mentored 3 junior developers and conducted code reviews
+
+Software Engineer — WebDev Inc. | Jun 2019 - Dec 2021
+- Built microservices architecture with Python Flask, handling 10M+ requests per month
+- Integrated PostgreSQL and Redis for optimized data access patterns
+- Developed automated testing suites achieving 95% code coverage
+- Collaborated with product teams to translate requirements into technical specifications
+
+EDUCATION
+Bachelor of Science in Computer Science — University of Technology | 2019
+- GPA: 3.7/4.0
+- Relevant coursework: Data Structures, Algorithms, Software Engineering, Database Systems

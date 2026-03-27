@@ -1,0 +1,29 @@
+Sarah Johnson
+Email: sarah.j@email.com | Phone: (555) 987-6543
+
+SUMMARY
+Data scientist with 3 years of experience in machine learning, statistical analysis, and data visualization. Skilled in Python, TensorFlow, and SQL. Experienced in building predictive models and deploying ML pipelines in production environments.
+
+SKILLS
+- Languages: Python, R, SQL
+- ML/AI: TensorFlow, PyTorch, scikit-learn, Keras
+- Data: Pandas, NumPy, Apache Spark, Hadoop
+- Visualization: Matplotlib, Seaborn, Tableau, Power BI
+- Tools: Jupyter, Git, Docker, MLflow
+- Cloud: AWS SageMaker, Google Cloud AI Platform
+
+EXPERIENCE
+Data Scientist — DataDriven Analytics | Mar 2022 - Present
+- Developed predictive customer churn model achieving 92% accuracy using XGBoost
+- Built ETL pipelines processing 2TB+ of daily data using Apache Spark
+- Created interactive dashboards in Tableau for executive stakeholders
+- Implemented A/B testing framework that improved conversion rates by 15%
+
+Junior Data Scientist — InsightTech | Jul 2021 - Feb 2022
+- Analyzed large datasets using Python and SQL to identify business trends
+- Built NLP models for sentiment analysis of customer reviews
+- Automated report generation reducing manual work by 20 hours per week
+
+EDUCATION
+Master of Science in Data Science — State University | 2021
+Bachelor of Science in Mathematics — City College | 2019

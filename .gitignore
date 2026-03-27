@@ -1,0 +1,52 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Backend dependencies
+backend/venv/
+backend/.venv/
+backend/env/
+
+# Backend Python cache and artifacts
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.egg-info/
+backend/dist/
+backend/build/
+backend/*.egg-info/
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/.pnpm-debug.log
+
+# Frontend build artifacts
+frontend/dist/
+frontend/build/
+frontend/.env.local
+frontend/.env.*.local
+
+# IDE and editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Chroma vector database (optional - uncomment if you don't want to push it)
+# backend/chroma_db/
+
+# Temporary files
+*.tmp
+.temp/
